@@ -1,0 +1,1 @@
+# akademik.smpn6kopang.sch.id.
